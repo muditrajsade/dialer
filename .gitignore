@@ -1,0 +1,15 @@
+# Data files
+*.csv
+
+# Environment variables
+.env.local
+
+# Virtual environments
+venv/
+
+# Python cache
+__pycache__/
+
+# Specific Python files to ignore
+secret_keys.py
+temp_test.py
